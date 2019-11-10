@@ -1,8 +1,8 @@
 The gispro-python-deploy toolbox consist of several tools for authoring the deploy configurations and the deploy tool itself:
-* CreateMapserviceJSONTool
-* UpdateMapserviceJSONTool
-* AddDatabaseInfo
-* AddSecurityInfo
+* [CreateMapserviceJSONTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/CreateMapserviceJSONTool)
+* [UpdateMapserviceJSONTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/UpdateMapserviceJSONTool)
+* [AddDatabaseInfo](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/AddDatabaseInfo)
+* [AddSecurityInfo](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/AddSecurityInfo)
 * [InstallMapserviceTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/InstallMapserviceTool)
 
 
