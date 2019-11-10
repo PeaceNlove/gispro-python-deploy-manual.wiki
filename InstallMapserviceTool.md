@@ -1,1 +1,1 @@
-tool
+[[images/InstallMapserviceToolUI.png]]
