@@ -5,6 +5,6 @@ The gispro-python-deploy toolbox consist of several tools for authoring the depl
 * [AddSecurityInfo](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/AddSecurityInfo)
 * [InstallMapserviceTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/InstallMapserviceTool)
 
-The Mapservice configuration is stored in a JSON file. The structure of this file can be found here
+The Mapservice configuration is stored in a JSON file. The structure of this file can be found [here](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/JSON-configuration)
 
 
