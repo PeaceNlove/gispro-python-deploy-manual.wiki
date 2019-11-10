@@ -7,4 +7,6 @@ The gispro-python-deploy toolbox consist of several tools for authoring the depl
 
 The Mapservice configuration is stored in a JSON file. The structure of this file can be found [here](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/JSON-configuration)
 
+The tools use global configuration file PublishTools.ini to describe the server configurations which the tools use PublishTools.ini. The structure of this file can be found here
+
 
