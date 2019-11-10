@@ -3,6 +3,6 @@ The gispro-python-deploy toolbox consist of several tools for authoring the depl
 * UpdateMapserviceJSONTool
 * AddDatabaseInfo
 * AddSecurityInfo
-* InstallMapserviceTool
+* [InstallMapserviceTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/InstallMapserviceTool)
 
 
