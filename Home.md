@@ -1,3 +1,7 @@
+# Installation and configuration
+See [Installation and configuration](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/Installation-and-configuration) for instructions on installing and configuring ArcGIS Pro and Jenkins
+
+# Using the tools
 The gispro-python-deploy toolbox consist of several tools for authoring the deploy configurations and the deploy tool itself:
 * [CreateMapserviceJSONTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/CreateMapserviceJSONTool)
 * [UpdateMapserviceJSONTool](https://github.com/PeaceNlove/gispro-python-deploy-manual/wiki/UpdateMapserviceJSONTool)
