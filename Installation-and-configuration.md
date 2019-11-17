@@ -17,7 +17,7 @@ Install ArcGIS Pro with the default options. See licensing for more information 
 Jenkins will be used to checkout the repositories and to run the Python scripts
 Install Jenkins with default options.
 Go to Windows Services and configure the Jenkins service to run under the Service Account.
-Run the powershell script. This powershell script configures Jenkins Service to interact with the desktop. This setting is only available in the services menu when the service runs under Local System Account, but this account has insufficient privileges. 'interact with the desktop' is required to get font symbology working with custom fonts. If custom fonts are used for point symbols and this 'interact with the desktop' setting is not set, the custom fonts will be replaced with default fonts and the symbology will break in the resulting mapservice.
+Run the powershell [script](https://github.com/PeaceNlove/gispro-python-deploy-manual/blob/master/Scripts/DesktopInteraction.ps1). This powershell script configures Jenkins Service to interact with the desktop. This setting is only available in the services menu when the service runs under Local System Account, but this account has insufficient privileges. 'interact with the desktop' is required to get font symbology working with custom fonts. If custom fonts are used for point symbols and this 'interact with the desktop' setting is not set, the custom fonts will be replaced with default fonts and the symbology will break in the resulting mapservice.
 
 ## GIT
 Install the GIT client 
