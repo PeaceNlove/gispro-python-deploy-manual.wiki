@@ -21,7 +21,7 @@ maxRecordCount | integer |  1 - 100000 | Optional, sets the maximum number of re
 maxSampleSize | integer |  1 - 1000000 | Optional, sets the maximum sample size
 maxStartupTime | integer |  1 - 2400 | Optional, sets the maximum startup time in seconds
 maxUsageTime | integer |  1 - 2400 | Optional, sets the maximum time in seconds an instance can use to process a request before a timeout is returned
-maxWaitTime | Optional, sets the maximum time in seconds an client can wait for a request to be processed before a timeout is returned
+maxWaitTime | integer |  1 - 2400 | Optional, sets the maximum time in seconds an client can wait for a request to be processed before a timeout is returned
 minInstancesPerNode | integer | 0 - 25 | Optional, sets the minimum number of instances of a Mapservice per server
 name
 portalFolder | string | | Optional, the Portal folder the Mapservice is published to
