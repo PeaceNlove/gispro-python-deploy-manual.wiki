@@ -1,5 +1,5 @@
 Key| Type| Values | Description
---- | --- 
+--- | --- | --- | --- 
 action | string | "publishSD" | Required, must be publishSD
 antialiasingMode | string | "FASTEST","FAST","NORMAL","BEST","NONE" | Optional, sets the geometry antialiasing mode
 aprx | string | | Required, the filename of the ArcGIS Pro document
